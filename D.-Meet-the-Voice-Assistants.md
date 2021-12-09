@@ -1,5 +1,5 @@
 # Hi, I'm Faye. 
-**https://github.com/fayeanjeli/mms142-groupg-2021/wiki/A.-Definition**
+**Did you enjoy your learning experience with our webpage?**
 
 # Hi, I’m Jass.
 
