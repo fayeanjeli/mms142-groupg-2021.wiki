@@ -2,6 +2,8 @@
 
 One example of disruptive technology is **Natural Language Processing** (**NLP**). It is a branch of artificial intelligence, allowing humans to communicate (effectively) and interact with computers through natural language (Garbade, 2018). With NLP and its computational linguistics and machine learning models, computers can understand the human language that comes as text or voice data (IBM Cloud Education, 2020). This technology offers hassle-free human-computer interaction and digital assistance to its users. Bolaños (2021) mentioned that the common uses of NLP are translation, speech recognition, sentiment analysis, chatbots, Question-Answer systems, text summarization, market intelligence, text classification, and grammar checking.
 
+# Apps That Use NLP
+
 ## Apple with Siri
 ![](https://www.cnet.com/a/img/SjZtsz4IBY0r_NahiHS-iVkbXDI=/1092x614/2018/08/30/244192ed-df70-4e51-ae27-2e1d18c5c0a5/siri.jpg)
 
