@@ -1,8 +1,10 @@
 # Natural Language Processing (NLP) disrupts the status quo of the market field practice it is disrupting
 
-As people get accustomed to using technology in everyday life, researchers and scientists strive to create a technology to initiate understanding between humans and technology and to increase productivity. Thus, virtual voice assistants were created and because of its accuracy, availability and affordability it has become a disruptive technology. The common features of a virtual voice assistant is to make and receive calls, report weather information and news, provide directions and schedules, play music and video, control home appliances, elderly care and assistance, emergency services and shopping. (Noten, 2018).
+As people get accustomed to using technology in everyday life, researchers and scientists strive to create a technology to initiate understanding between humans and technology and to increase productivity. Thus, virtual voice assistants were created and because of their accuracy, availability, and affordability, it has become a disruptive technology. The common features of a virtual voice assistant are to make and receive calls, report weather information and news, provide directions and schedules, play music and video, control home appliances, elderly care and assistance, emergency services, and shopping. (Noten, 2018).
 
 ### **Financial Industry**
+
+![](https://thumbor.forbes.com/thumbor/960x0/https%3A%2F%2Fblogs-images.forbes.com%2Fhuawei%2Ffiles%2F2018%2F10%2FiStock-840003354-1200x800.jpg)
 
 The financial field is (heavily) influenced by digital banking technology. We know the financial system’s sensitive nature. With that, users will be hesitant to engage in the deposit and withdrawal of money. Individuals express their concerns about voice assistants. They are inside a home, a shared space, and talking about authentication methods may pose risks (Answer Lab Research, 2018). 
 
