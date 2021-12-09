@@ -8,6 +8,14 @@ The financial field is (heavily) influenced by digital banking technology. We kn
 
 Still, because of the features of NLP in managing challenging tasks smoothly and accurately, many banks today have adopted virtual voice assistants to show customers their checking, savings, transactions, billing due dates, etc. (Noten, 2018).
 
+### **Marketing Industry**
+
+![](https://thumbor.forbes.com/thumbor/960x0/https%3A%2F%2Fspecials-images.forbesimg.com%2Fdam%2Fimageserve%2F1127256868%2F960x0.jpg%3Ffit%3Dscale)
+
+When shopping for products, companies take extra care to ensure that their products are visually appealing with their brand logo attached. These days, customers need only to look at pixels of their preferred products due to the advent of online shopping. Amazon utilizes NLP to analyze a customer’s behavior. It happens through browsing history, wish lists, and purchase history; to provide better customer satisfaction and experience (Durairaj, 2020). Even buying online can be done with the help of a voice assistant. There is also the advent of voice commerce which utilizes voice commands to purchase goods online. (Caughill, 2018).
+
+As more businesses boom, the same goes with the customer demands. When there is an immense wave of customer queries, companies turn to automated chatbots to handle the inquiries. Chatbots are artificial intelligence (AI) programs that use natural language processing (NLP) to simulate a human conversation, utilizing texts, voice commands, or both through websites or messaging applications (Frankenfield, 2020). Due to popular and convenient demand, chatbots are now being used more often instead of humans.
+
 ### **Healthcare industry**
 
 Healthcare workers record various amounts of patients’ data. It is unavoidable that they may encounter lost records and illegible notes. This situation is where NLP comes in handy. NLP can examine hordes of records and distinguish relationships between the patient’s diagnosis and medications (Stiehler, 2018). With that, NLP shows a multifunctional nature that consumes less time and increases comfort, convenience, and accuracy.
