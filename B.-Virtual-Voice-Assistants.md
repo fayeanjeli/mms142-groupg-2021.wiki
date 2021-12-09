@@ -14,3 +14,15 @@ The idea of a conversational way to interact with all information in the world s
 ![](https://i.guim.co.uk/img/media/f183d9937a705b78a19c48d286edd2031e262242/149_311_5091_3054/master/5091.jpg?width=465&quality=45&auto=format&fit=max&dpr=2&s=cee7450b2ced33e9398947c4b834dff7)
 
 Another example of a virtual assistant is called **Amazon Alexa**. Its features are almost the same as Siri and others of its kind. But, Alexa is more of a home assistant than Siri, a digital assistant specifically in iPhones. According to Kate Kozuch, Alexa currently possesses more than 3,000 skills available, which lets you control the best smart home devices. Some of the best skills Alexa has are Alexa guard, getting exclusive Amazon deals, calling another Alexa-enabled device, and it can also send a virtual hug. This software works when it hears a trigger word followed by the user command or request. It can also be customized to respond using 20 language/dialect combinations. Alexa uses natural language interpretation as well to process and act upon requests.
+
+## Google Assistant
+
+![](https://images.idgesg.net/images/article/2019/05/google-assistant-platform-100797699-large.jpg?auto=webp&quality=85,70) 
+
+It is a virtual voice assistant introduced in 2016 during Google’s I/O conference held in California (TechRepublic Staff, 2021). It also functions like Apple’s Siri when it comes to voice commands. However, **Google Assistant** can handle more requests and queries from its users since they linked it to Google Search, which holds many resources (Sullivan, 2017). It allows for task completion, search assistance, and it is also capable of keeping up with the conversation. According to Rutnik (2021), Google Assistant is already built-in in most gadgets, and it may also connect to other smart home devices, including lamps and security cameras. While this voice assistant usually deals with general tasks, one may also use its services for entertainment purposes.
+
+## Microsoft with Cortana
+
+![](https://pbs.twimg.com/media/EPFSXY_WsAApSpZ.png)
+
+Microsoft also released a virtual voice assistant called **Cortana**. Initially, it was intended to be used in Windows Phone in 2014 but integrated later with Windows 10 PCs in 2015 (Lyons & White, 2021). Like any virtual assistant, Cortana helps its users in various ways. For instance, in organizing and managing their engagements daily by interpreting text or voice inputs. However, it receives less attention versus its rival virtual voice assistants from Apple and Google. Cortana offers the same general services one would expect from a voice assistant, and according to Kapko (2018), Cortana could even be a substantial assistant for business-related matters of users. It also boasts integration with Windows and Office. It could help assist its users when working on apps including, but not limited to, Office 365, Outlook, Gmail, and LinkedIn.
