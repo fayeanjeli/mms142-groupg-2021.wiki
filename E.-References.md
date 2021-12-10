@@ -7,7 +7,7 @@ Answer Lab Research. (2018, January 30). Financial Brands Have Obstacles to Clea
 
 Beal, V. (2021, December 1). _Alexa_. Webopedia. https://www.webopedia.com/definitions/alexa/
 
-Beatrice, A. (2021) _A take on real-world applications of natural language processing_. Analytics Insights. 
+Beatrice, A. (2021). _A take on real-world applications of natural language processing_. Analytics Insights. 
    https://www.analyticsinsight.net/a-take-on-real-world-applications-of-natural-language-processing/
 
 Bolaños, X. (2021, September 29). _How Natural Language Processing with Machine Learning is driving innovation_.
