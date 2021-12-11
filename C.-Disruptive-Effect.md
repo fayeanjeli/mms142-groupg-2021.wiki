@@ -12,7 +12,7 @@ Still, because of the features of NLP in managing challenging tasks smoothly and
 
 ### **Marketing Industry**
 
-![](https://thumbor.forbes.com/thumbor/960x0/https%3A%2F%2Fspecials-images.forbesimg.com%2Fdam%2Fimageserve%2F1127256868%2F960x0.jpg%3Ffit%3Dscale)
+![](https://gifimage.net/wp-content/uploads/2017/10/marketing-gif-9.gif)
 
 When shopping for products, companies take extra care to ensure that their products are visually appealing with their brand logo attached. These days, customers need only to look at pixels of their preferred products due to the advent of online shopping. Amazon utilizes NLP to analyze a customer’s behavior. It happens through browsing history, wish lists, and purchase history; to provide better customer satisfaction and experience (Durairaj, 2020). Even buying online can be done with the help of a voice assistant. There is also the advent of voice commerce which utilizes voice commands to purchase goods online. (Caughill, 2018).
 
@@ -20,7 +20,7 @@ As more businesses boom, the same goes with the customer demands. When there is 
 
 ### **Healthcare industry**
 
-![](https://lupusnewstoday.com/wp-content/uploads/2018/08/shutterstock_400002673-760x475@2x.jpg)
+![](https://i.pinimg.com/originals/51/d7/e7/51d7e77c36a68ee327dcb68337222b1e.gif)
 
 Healthcare workers record various amounts of patients’ data. It is unavoidable that they may encounter lost records and illegible notes. This situation is where NLP comes in handy. NLP can examine hordes of records and distinguish relationships between the patient’s diagnosis and medications (Stiehler, 2018). With that, NLP shows a multifunctional nature that consumes less time and increases comfort, convenience, and accuracy.
 
