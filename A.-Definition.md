@@ -1,7 +1,7 @@
 # Disruptive Technologies in the Context of Natural Language Processing (NLP)
 ![soundwave](https://i.pinimg.com/originals/1d/73/5a/1d735ad8eee8350adc96d50e1421ee6d.gif?fbclid=IwAR3ZnkJobH_BEqEFnLVargiN6dyRHgfs-ZAcgciUJsfPORyEVKc7a5sKGAE)
 
-``Pin Img. (n.d.).Originals. Retrieved December 11, 2021, from https://i.pinimg.com/originals/1d/73/5a/1d735ad8eee8350adc96d50e1421ee6d.gif?fbclid=IwAR3lFx2sszjqPSbK23ld8bUGN22Iel83di9FZnu9CY76qm4HE8cR0FM7row`
+> Pin Img. (n.d.).Originals. Retrieved December 11, 2021, from https://i.pinimg.com/originals/1d/73/5a/1d735ad8eee8350adc96d50e1421ee6d.gif?fbclid=IwAR3lFx2sszjqPSbK23ld8bUGN22Iel83di9FZnu9CY76qm4HE8cR0FM7row
 
 **Disruptive technology** is a type of invention that drastically changes the behavior of markets and consumers. Because it has more high-end features, Disruptive Technology _displaces_, if not renders obsolete, old models, processes, and systems. 
  
