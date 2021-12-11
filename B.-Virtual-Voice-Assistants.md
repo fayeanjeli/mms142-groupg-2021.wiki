@@ -19,12 +19,12 @@ Another example of a virtual assistant is called **Amazon Alexa**. Its features 
 
 ## Google Assistant
 
-![](https://images.idgesg.net/images/article/2019/05/google-assistant-platform-100797699-large.jpg?auto=webp&quality=85,70) 
+![](https://cdn.dribbble.com/users/396214/screenshots/3506195/media/7d01b32682cf29785f544fd612f66808.gif) 
 
 It is a virtual voice assistant introduced in 2016 during Google’s I/O conference held in California (TechRepublic Staff, 2021). It also functions like Apple’s Siri when it comes to voice commands. However, **Google Assistant** can handle more requests and queries from its users since they linked it to Google Search, which holds many resources (Sullivan, 2017). It allows for task completion, search assistance, and it is also capable of keeping up with the conversation. According to Rutnik (2021), Google Assistant is already built-in in most gadgets, and it may also connect to other smart home devices, including lamps and security cameras. While this voice assistant usually deals with general tasks, one may also use its services for entertainment purposes.
 
 ## Microsoft with Cortana
 
-![](https://pbs.twimg.com/media/EPFSXY_WsAApSpZ.png)
+![](https://cdn.vox-cdn.com/thumbor/n8BXp4tYhld8rcU4ihyOM6atKSo=/0x0:400x300/620x413/filters:focal(168x118:232x182):gifv():no_upscale()/cdn.vox-cdn.com/uploads/chorus_image/image/52572661/cortanagif.0.0.gif)
 
 Microsoft also released a virtual voice assistant called **Cortana**. Initially, it was intended to be used in Windows Phone in 2014 but integrated later with Windows 10 PCs in 2015 (Lyons & White, 2021). Like any virtual assistant, Cortana helps its users in various ways. For instance, in organizing and managing their engagements daily by interpreting text or voice inputs. However, it receives less attention versus its rival virtual voice assistants from Apple and Google. Cortana offers the same general services one would expect from a voice assistant, and according to Kapko (2018), Cortana could even be a substantial assistant for business-related matters of users. It also boasts integration with Windows and Office. It could help assist its users when working on apps including, but not limited to, Office 365, Outlook, Gmail, and LinkedIn.
