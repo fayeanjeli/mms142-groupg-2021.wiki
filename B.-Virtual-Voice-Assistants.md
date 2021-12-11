@@ -19,7 +19,7 @@ Another example of a virtual assistant is called **Amazon Alexa**. Its features 
 
 ## Google Assistant
 
-![](https://cdn.dribbble.com/users/396214/screenshots/3506195/media/7d01b32682cf29785f544fd612f66808.gif) 
+![](https://res.cloudinary.com/wnotw/images/c_limit,w_1536,q_auto:eco,f_auto/v1531260336/hktjlgxxabstyve9it5n/google-assistant) 
 
 It is a virtual voice assistant introduced in 2016 during Google’s I/O conference held in California (TechRepublic Staff, 2021). It also functions like Apple’s Siri when it comes to voice commands. However, **Google Assistant** can handle more requests and queries from its users since they linked it to Google Search, which holds many resources (Sullivan, 2017). It allows for task completion, search assistance, and it is also capable of keeping up with the conversation. According to Rutnik (2021), Google Assistant is already built-in in most gadgets, and it may also connect to other smart home devices, including lamps and security cameras. While this voice assistant usually deals with general tasks, one may also use its services for entertainment purposes.
 
