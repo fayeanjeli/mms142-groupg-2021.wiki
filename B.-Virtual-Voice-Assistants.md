@@ -5,7 +5,7 @@ One example of disruptive technology is **Natural Language Processing** (**NLP**
 # Apps That Use NLP
 
 ## Apple with Siri
-![](https://www.cnet.com/a/img/SjZtsz4IBY0r_NahiHS-iVkbXDI=/1092x614/2018/08/30/244192ed-df70-4e51-ae27-2e1d18c5c0a5/siri.jpg)
+![](https://cdn.dribbble.com/users/1688629/screenshots/10816010/media/6ecee26a9dc758533b2e3d2558ccb3f7.gif)
 
 The idea of a conversational way to interact with all information in the world sprouted in the early 1990s. It was the first version of Siri. SRI International, which later became Siri, Inc., developed the software. But then it was acquired by Apple in 2010 and debuted in 2011. The said virtual assistant features direction navigation, searching the web, relaying information, changing settings, scheduling events and reminders, solving math equations, sending money, and many more. The software company Scansoft merged with Nuance Communications in 2005 recruited a voice talent named Susan Bennett. She recorded her voice saying sentences and phrases for four hours each day for a month. Then, the company linked it together to create the voice of Siri. In addition, Karen Jacobsen also voiced the original Australian voice of Siri. For the British male voice of Siri, it was Jon Biggs who did it. In iOS 11, Apple develops a new female voice with deep learning technology from hundreds of candidates and their hours of speech. Siri works by collecting audio and converting it into a data file then sending it to Apple servers. Once the servers receive the voice data, it will go through flowcharts formed by a vast database of questions and answers.
 
