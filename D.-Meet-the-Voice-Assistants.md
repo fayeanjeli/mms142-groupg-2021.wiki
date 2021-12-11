@@ -1,3 +1,4 @@
+![](https://fayeanjeli.github.io/mms142-DRAFT/faye.png)
 # Hi, I'm Faye. 
 **Did you enjoy your learning experience with our webpage?**
 
