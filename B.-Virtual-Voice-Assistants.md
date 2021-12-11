@@ -20,11 +20,15 @@ Another example of a virtual assistant is called **Amazon Alexa**. Its features 
 ## Google Assistant
 
 ![](https://res.cloudinary.com/wnotw/images/c_limit,w_1536,q_auto:eco,f_auto/v1531260336/hktjlgxxabstyve9it5n/google-assistant) 
+> Sasha. (n.d.). Google assistant. Working Not Working. Retrieved December 11, 2021, from https://workingnotworking.com/projects/135520-google-assistant.  
 
 It is a virtual voice assistant introduced in 2016 during Google’s I/O conference held in California (TechRepublic Staff, 2021). It also functions like Apple’s Siri when it comes to voice commands. However, **Google Assistant** can handle more requests and queries from its users since they linked it to Google Search, which holds many resources (Sullivan, 2017). It allows for task completion, search assistance, and it is also capable of keeping up with the conversation. According to Rutnik (2021), Google Assistant is already built-in in most gadgets, and it may also connect to other smart home devices, including lamps and security cameras. While this voice assistant usually deals with general tasks, one may also use its services for entertainment purposes.
 
 ## Microsoft with Cortana
 
 ![](https://fayeanjeli.github.io/mms142-DRAFT/cortana.gif)
+> Warren, T. (2017, January 3). Nissan teases Microsoft's Cortana assistant in its cars. The Verge. Retrieved December 11, 2021, from https://www.theverge.com/ces/2017/1/3/14155262/nissan-microsoft-cortana-cars-teaser-video-ces-2017.   
 
 Microsoft also released a virtual voice assistant called **Cortana**. Initially, it was intended to be used in Windows Phone in 2014 but integrated later with Windows 10 PCs in 2015 (Lyons & White, 2021). Like any virtual assistant, Cortana helps its users in various ways. For instance, in organizing and managing their engagements daily by interpreting text or voice inputs. However, it receives less attention versus its rival virtual voice assistants from Apple and Google. Cortana offers the same general services one would expect from a voice assistant, and according to Kapko (2018), Cortana could even be a substantial assistant for business-related matters of users. It also boasts integration with Windows and Office. It could help assist its users when working on apps including, but not limited to, Office 365, Outlook, Gmail, and LinkedIn.
+
+***
