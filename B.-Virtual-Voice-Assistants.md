@@ -11,7 +11,7 @@ The idea of a conversational way to interact with all information in the world s
 
 ## Amazon Alexa
 
-![](https://lh6.googleusercontent.com/gcjtHRP_3SJGeTteuqXKSiIvOLmxbIcL7Z5MnF5jeqND3fFKW6z4-13Bn5SpuwTFt1Ln15vbdecRYW0gAqTUBOU1n5I3piZ30AsCpkJrBkTNQC3l1iFl89kd6opcMYEn8PQwNdJt)
+![](https://fayeanjeli.github.io/mms142-DRAFT/alexa.gif)
 
 Another example of a virtual assistant is called **Amazon Alexa**. Its features are almost the same as Siri and others of its kind. But, Alexa is more of a home assistant than Siri, a digital assistant specifically in iPhones. According to Kate Kozuch, Alexa currently possesses more than 3,000 skills available, which lets you control the best smart home devices. Some of the best skills Alexa has are Alexa guard, getting exclusive Amazon deals, calling another Alexa-enabled device, and it can also send a virtual hug. This software works when it hears a trigger word followed by the user command or request. It can also be customized to respond using 20 language/dialect combinations. Alexa uses natural language interpretation as well to process and act upon requests.
 
